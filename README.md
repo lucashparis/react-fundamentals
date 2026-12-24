@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+# React Fundamentals
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A study project with 13 small exercises on the basics of React, all shown as cards on a single page.
 
-## Available Scripts
+## Exercises
 
-In the project directory, you can run:
+Each card is numbered in the order it was studied. The page lists the newest first.
 
-### `npm start`
+| # | Exercise | What it practices | Code |
+|---|----------|-------------------|------|
+| 01 | First component | A function component that renders a local value | [basics/First.jsx](src/components/basics/First.jsx) |
+| 02 | Component with parameters | Passing data through props | [basics/WithParameters.jsx](src/components/basics/WithParameters.jsx) |
+| 03 | Fragment | Returning several elements without a wrapper | [basics/Fragment.jsx](src/components/basics/Fragment.jsx) |
+| 04 | Random number | A random integer between two props | [basics/Random.jsx](src/components/basics/Random.jsx) |
+| 05 | Components with children | `children` and `cloneElement` to share a parent's props | [basics/Family.jsx](src/components/basics/Family.jsx) |
+| 06 | Students list | Rendering a list with `map` and `key` | [repeat/ListStudents.jsx](src/components/repeat/ListStudents.jsx) |
+| 07 | Products table | Rendering table rows from data | [repeat/ProductsTable.jsx](src/components/repeat/ProductsTable.jsx) |
+| 08 | Conditional rendering | A ternary and a custom `If`/`Else` component | [conditional/](src/components/conditional) |
+| 09 | Direct communication | Parent to child, through props | [comunication/DirectFather.jsx](src/components/comunication/DirectFather.jsx) |
+| 10 | Indirect communication | Child to parent, through a callback | [comunication/IndirectFather.jsx](src/components/comunication/IndirectFather.jsx) |
+| 11 | Controlled component | Inputs driven by state, compared with read-only and uncontrolled ones | [form/Input.jsx](src/components/form/Input.jsx) |
+| 12 | Counter | A class component split into display, step input and buttons | [counter/](src/components/counter) |
+| 13 | Mega | A lottery number generator: 5 to 12 unique numbers from 1 to 60 | [mega/Mega.jsx](src/components/mega/Mega.jsx) |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- React 18
+- Create React App (`react-scripts` 5)
+- JavaScript and JSX
+- Plain CSS with Flexbox
 
-### `npm test`
+## Project structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```
+src/
+  App.jsx          page with one card per exercise
+  index.js         React entry point
+  components/
+    basics/        exercises 01 to 05
+    repeat/        exercises 06 and 07
+    conditional/   exercise 08
+    comunication/  exercises 09 and 10
+    form/          exercise 11
+    counter/       exercise 12
+    mega/          exercise 13
+    layout/        the Card component that wraps each exercise
+  data/            sample students and products
+```
 
-### `npm run build`
+## Running locally
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+You need Node.js and npm. No environment variables are required.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/lucashparis/react-fundamentals.git
+cd react-fundamentals
+npm ci
+npm start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The app runs at [http://localhost:3000](http://localhost:3000).
 
-### `npm run eject`
+To create a production build:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm run build
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Status
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This is a learning project and is not deployed. It has no automated tests, and Create React App is [no longer recommended](https://react.dev/blog/2025/02/14/sunsetting-create-react-app) for new projects.
