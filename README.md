@@ -69,3 +69,7 @@ npm run build
 ## Status
 
 This is a learning project and is not deployed. It has no automated tests, and Create React App is [no longer recommended](https://react.dev/blog/2025/02/14/sunsetting-create-react-app) for new projects.
+
+## License
+
+[MIT](LICENSE). The React logo icons in `public/` come from the Create React App template. They are not covered by this license, and this project is not affiliated with the owners of the React brand.
